@@ -1,0 +1,40 @@
+⚠ [2134/2137] Built Anschluss (1.5s)
+warning: Anschluss.lean: imports `Mathlib.Analysis.SpecificLimits.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Anschluss.lean: imports `Mathlib.MeasureTheory.Integral.Lebesgue.Add` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Anschluss.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Anschluss.lean:85:0: 'Anschluss.finiteTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Anschluss.lean:86:0: 'Anschluss.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Anschluss.lean:87:0: 'Anschluss.finiteWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Anschluss.lean:88:0: 'Anschluss.oneSided' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Anschluss.lean:89:0: 'Anschluss.dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Anschluss.lean:90:0: 'Anschluss.geometricTransfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2135/2137] Built Hodge (2.3s)
+warning: Hodge.lean: imports `Mathlib.Analysis.Complex.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hodge.lean: imports `Mathlib.Analysis.SpecialFunctions.Pow.Real` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hodge.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hodge.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hodge.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: Hodge.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+info: Hodge.lean:355:0: 'AndanteFenster.Box.cover' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:356:0: 'AndanteFenster.Data.countZero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:357:0: 'AndanteFenster.Data.free_of_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:358:0: 'AndanteFenster.Data.H2_of_free' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:359:0: 'AndanteFenster.Data.critical_of_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:360:0: 'AndanteFenster.Data.critical_iff_H2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:361:0: 'AndanteFenster.incompatible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:362:0: 'AndanteFenster.fluxThree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:363:0: 'AndanteFenster.EM.rectangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:364:0: 'AndanteFenster.EM.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:365:0: 'AndanteFenster.EM.combined' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:366:0: 'AndanteFenster.EM.carried' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:367:0: 'AndanteFenster.EM.large257' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:368:0: 'AndanteFenster.EM.failure257' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:369:0: 'AndanteFenster.EM.B10_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:370:0: 'AndanteFenster.EM.corner' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:371:0: 'AndanteFenster.Window.affine' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:372:0: 'AndanteFenster.Window.convexHinge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:373:0: 'AndanteFenster.Window.atom' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Hodge.lean:374:0: 'AndanteFenster.Window.chord' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [2136/2137] Built AndanteFenster (1.4s)
+info: AndanteFenster.lean:29:0: 'AndanteFenster.combinedWindow' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (2137 jobs).

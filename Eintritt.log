@@ -1,0 +1,6 @@
+Q=1, p=5  408036105958874 <= 10^15 U(p/2) <= 408036105958875
+Q=1  47 Koeffizientenvergleiche bestanden, 47 positiv, 0 negativ
+Q=3, p=13  436543644420783 <= 10^15 U(p/2) <= 436543644420784
+Q=3  22 Koeffizientenvergleiche bestanden, 22 positiv, 0 negativ
+Q=5  11 Koeffizientenvergleiche bestanden, 11 positiv, 0 negativ
+Nur Primzahlen bis 211 geprüft. Keine Aussage über die unendliche Folge.
